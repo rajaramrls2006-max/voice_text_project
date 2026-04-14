@@ -1,0 +1,5 @@
+Django==5.2.5
+gTTS==2.5.4
+pipwin==0.5.2
+PyAudio==0.2.14
+SpeechRecognition==3.14.3
